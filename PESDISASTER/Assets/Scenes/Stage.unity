@@ -7019,6 +7019,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 591244753}
     m_Modifications:
+    - target: {fileID: 164570164615631214, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 164570164615631214, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 164570164615631214, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 164570164615631214, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1213610836403098342, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -7085,7 +7101,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1213610836403098342, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: 1118.6
       objectReference: {fileID: 0}
     - target: {fileID: 1213610836403098342, guid: afc48925a84fbcb4aa2a4bbc34f7679c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
