@@ -1832,6 +1832,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3982117691754105012, guid: a8268e8371d178944aca289297f7cd6b, type: 3}
+      propertyPath: CurrentLanguage
+      value: Japanese
+      objectReference: {fileID: 0}
     - target: {fileID: 4718631275230635071, guid: a8268e8371d178944aca289297f7cd6b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
