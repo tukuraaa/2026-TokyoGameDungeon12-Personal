@@ -156,7 +156,13 @@ namespace PESDISASTER
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
             // ---------------------------------------
+        }
 
+        /// <summary>
+        /// シーン最初に呼び出されるメソッド
+        /// </summary>
+        private void Start()
+        {
             // イントロ演出を開始
             StartCoroutine(IntroEventCoroutine());
         }
