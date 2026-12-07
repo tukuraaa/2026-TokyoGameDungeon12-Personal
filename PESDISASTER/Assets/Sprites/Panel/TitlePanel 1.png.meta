@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: daaaf93a8748dce418bc85237e20c589
+guid: 780102fe8d4dda34eb7ba4f1103b35de
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -136,13 +136,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TitlePanel_0
+      name: TitlePanel 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 2138
-        height: 703
+        height: 721
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -151,8 +151,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 110b66ac66bb53e4f8f1401adf4c685d
-      internalID: 1593887693
+      spriteID: 1a7fd049987cca6479bf8354e33d4708
+      internalID: -730014759
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 195bd1514817afd418d956108fdcac99
+    spriteID: 36f249fe5ad582449ae4c80c5857cddc
     internalID: 0
     vertices: []
     indices: 
@@ -173,7 +173,11 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      TitlePanel_0: 1593887693
+      TitlePanel 1_0: -730014759
+      TitlePanel 1_1: -2120770721
+      TitlePanel 1_2: -1060644369
+      TitlePanel 1_3: 563976818
+      TitlePanel 1_4: 523141072
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
