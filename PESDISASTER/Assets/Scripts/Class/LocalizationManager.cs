@@ -40,6 +40,8 @@ namespace PESDISASTER
         /// <param name="languageCode"></param>
         public void ChangeLanguage(string languageCode)
         {
+            AudioManager.Instance.PlaySE("Click");
+
             // 初期の言語に指定の言語コードを代入する
             CurrentLanguage = languageCode;
 
